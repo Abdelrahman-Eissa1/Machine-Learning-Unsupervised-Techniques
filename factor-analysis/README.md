@@ -4,7 +4,7 @@ This module implements **Factor Analysis (FA)**, a generative latent variable mo
 
 ## 🧠 Mathematical Derivations
 
-This module includes complete proofs for:
+The course exercise included these derivations (written part, not in this repository):
 *   **Matrix Lemma:** $\frac{\partial f(X^T X)}{\partial X} = 2X \frac{\partial f(X^T X)}{\partial (X^T X)}$.
 *   **Gradients of the NLL:** Derived the gradients for the loading matrix $U$ and noise covariance $\Psi$ with respect to the negative log-likelihood.
 *   **Efficient Inversion:** Implementation of the **Woodbury Matrix Identity** to reduce computational complexity from $O(m^3)$ to $O(m \cdot l^2)$, where $m$ is the number of features and $l$ is the number of factors.

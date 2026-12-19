@@ -4,7 +4,7 @@ This module explores the statistical foundations of **Independent Component Anal
 
 ## 🧠 Theoretical Foundations
 
-This module includes the mathematical derivation and proofs for:
+The course exercise included the derivations for (written part, not in this repository):
 *   **Cumulant Generating Functions:** Proof of additivity $\kappa_n(X + Y) = \kappa_n(X) + \kappa_n(Y)$ and scaling $\kappa_n(\alpha X) = \alpha^n \kappa_n(X)$ for independent variables.
 *   **Central Limit Theorem & Non-Gaussianity:** Demonstrating why the sum of independent variables tends toward a Gaussian distribution, and how maximizing non-Gaussianity (Kurtosis) allows for the recovery of original sources.
 *   **Moments of Normal Distributions:** Derived recurrence relations for higher-order moments of standard normal variables to determine their third and fourth cumulants.

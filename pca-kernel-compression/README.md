@@ -2,9 +2,9 @@
 
 This module explores the dual nature of Principal Component Analysis: as a tool for lossy data compression and as a basis for non-linear manifold learning via Kernels.
 
-## 🧠 Theoretical Proofs
-*   **Positive Semi-Definiteness:** Mathematically proved that the covariance matrix $\mathbf{C} = \frac{1}{n}\mathbf{X}^T\mathbf{X}$ is positive semi-definite.
-*   **Eigenvalue Significance:** Proved that $\lambda \ge 0$ for all components, ensuring that variance is a physically meaningful, non-negative quantity used to rank features.
+## 🧠 Theory (written part of the exercise)
+*   **Positive Semi-Definiteness:** Showed that the covariance matrix $\mathbf{C} = \frac{1}{n}\mathbf{X}^T\mathbf{X}$ is positive semi-definite.
+*   **Eigenvalue Significance:** Showed that $\lambda \ge 0$ for all components, ensuring that variance is a physically meaningful, non-negative quantity used to rank features.
 
 ## 🖼️ Image Compression (Eigenfaces)
 Using the `faces94` dataset (45x50 pixels), we analyzed the trade-off between the compression ratio and reconstruction fidelity.
